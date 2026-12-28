@@ -6,11 +6,13 @@
 
 [Co-author](https://github.com/suyoumo/3DGameAgentBench/blob/fa2d4a2c672eb49759d3245497c781bb38a46524/CITATION.cff#L264-L266)  ·  [Hugging Face Daily Papers #1](https://huggingface.co/papers/2612.41291)  ·  [arXiv](https://arxiv.org/abs/2612.41291)  ·  [试玩 Arena](https://suyoumo.github.io/3DGameAgentBench_Guess_Arena_latest_publish/#/)
 
-**同一批游戏，代码一行没改，为什么榜首换了？**
+**一个功能消失了，Coding Agent 是改对了，还是改坏了？**
 
-3DGameAgentBench 是一套面向多轮开发的 Coding Agent 评测基准。研究覆盖 65 款 3D 游戏、529 条用户需求和 25 组 Agent 配置。评测逐轮追踪需求的新增、修改与撤回，并通过玩家盲测检验自动评分能否反映玩家偏好。
+用户在多轮开发中会新增、修改或撤回需求。只测最后一轮，可能漏掉本该保留的功能。照搬所有旧测试，又可能把按用户要求移除的功能误判为缺陷。
 
-只验收最后一轮需求，GPT-6.2-Astra 排第一。把仍然有效的旧需求也纳入验收，**GPT-6.3-Astra 反超。** 在通过末轮全部测试的 53 个版本中，**近一半（25 个）** 没能满足至少一项仍然有效的早期需求。
+3DGameAgentBench 追踪了 65 款 3D 网页游戏的 529 条用户需求。对每个保存的版本，评测都依据当时的需求历史确定**测什么、怎样才算通过**。研究团队根据最终交付版本对 25 组 Agent 配置进行排名，再跨版本回放部分测试，追踪问题最早何时出现、改动能否保留到交付。
+
+有 53 个交付版本通过了最后一轮的全部测试。再检查早先提出、交付时仍然有效的需求，**其中 25 个版本至少有一项测试未通过**。
 
 ## AI Hero · AI 之星
 
