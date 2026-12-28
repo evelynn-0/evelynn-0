@@ -1,21 +1,16 @@
 # Evelyn · AI 产品经理
 
-我给 AI 生成的游戏打过分，也给 AI 圈的黑话做了个打分器。
+关注模型选型和 Agent 评测。业余爱好是拆解 AI 圈的漂亮话。
 
-## [3DGameAgentBench](https://github.com/suyoumo/3DGameAgentBench) · 论文共同作者
+## [3DGameAgentBench](https://github.com/suyoumo/3DGameAgentBench)
 
-[arXiv 论文](https://arxiv.org/abs/2612.41291) · [Hugging Face](https://huggingface.co/papers/2612.41291) · [我的署名](https://github.com/suyoumo/3DGameAgentBench/blob/fa2d4a2c672eb49759d3245497c781bb38a46524/CITATION.cff#L264-L266)
+[Co-author](https://github.com/suyoumo/3DGameAgentBench/blob/fa2d4a2c672eb49759d3245497c781bb38a46524/CITATION.cff#L264-L266)  ·  [Hugging Face Daily Papers #1](https://huggingface.co/papers/2612.41291)  ·  [arXiv](https://arxiv.org/abs/2612.41291)  ·  [试玩 Arena](https://suyoumo.github.io/3DGameAgentBench_Guess_Arena_latest_publish/#/)
 
-让 Coding Agent 把游戏里的距离提示藏起来。提示是没了，上一关攒的食物还能带到下一关吗？
+**同一批游戏，代码一行没改，为什么榜首换了？**
 
-3DGameAgentBench 用 65 款 3D 游戏测试 Coding Agent 能否在多轮修改中实现新需求，同时保留仍然有效的旧功能。
+3DGameAgentBench 是一套面向多轮开发的 Coding Agent 评测基准。研究覆盖 65 款 3D 游戏、529 条用户需求和 25 组 Agent 配置。评测逐轮追踪需求的新增、修改与撤回，并通过玩家盲测检验自动评分能否反映玩家偏好。
 
-**自动评测得分更高的游戏，玩家也更喜欢吗？** 为了回答这个问题，我参与了两类玩家评测。
-
-- **人工评分**　我每次试玩一个版本，按画面、玩法、操控、音效和吸引力五个维度评分。
-- **Arena 对战盲测**　我在不知道模型身份的情况下，试玩同一款游戏的两个版本，选出更喜欢的一个，或判为平局。
-
-论文汇总了 27 位玩家的 2,301 次盲测对比。在参与盲测的 11 组配置中，自动评测总分排名与玩家 Elo 排名的 Spearman 相关系数为 **0.891**。
+只验收最后一轮需求，GPT-6.2-Astra 排第一。把仍然有效的旧需求也纳入验收，**GPT-6.3-Astra 反超。** 在通过末轮全部测试的 53 个版本中，**近一半（25 个）** 没能满足至少一项仍然有效的早期需求。
 
 ## AI Hero · AI 之星
 
