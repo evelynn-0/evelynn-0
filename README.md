@@ -1,6 +1,8 @@
 # Evelyn · AI 产品经理
 
-关注模型选型和 Agent 评测。业余爱好是拆解 AI 圈的漂亮话。
+关注模型选型和 Agent 评测。
+
+这里的两个项目，**一个评估 AI 到底能做什么，一个评估人们声称 AI 能做什么。**
 
 ## [3DGameAgentBench](https://github.com/suyoumo/3DGameAgentBench)
 
@@ -14,25 +16,15 @@
 
 ## AI Hero · AI 之星
 
-**越不懂 AI 的人，越容易成为部门的 AI 之星。**
+[AI Hero Generator · 转述器](https://github.com/evelynn-0/ai-hero-generator) · [AI Hero Detector · 鉴定器](https://github.com/evelynn-0/ai-hero-detector)
 
-我做了两个开源 Skill，一个负责演，一个负责拆。拿「我写了周报」试试。
+**AI Hero 通过话术生成与逆向拆解，探索 AI 时代的信息包装机制，以及如何识别技术叙事背后的真实价值。**
 
-| Skill | 表达示例 |
-| --- | --- |
-| [AI Hero Generator · 转述器](https://github.com/evelynn-0/ai-hero-generator) | 「个人与组织的信息接口正在被重写。」 |
-| [AI Hero Detector · 鉴定器](https://github.com/evelynn-0/ai-hero-detector) | 「所以，谁看了这份周报，做了什么不同的决定？」 |
+- **话术生成**　在事实、数据与立场保持不变的前提下，如何通过概念包装、技术隐喻和宏大叙事提升表达的说服力？
+- **量化评估**　从黑话浓度、比喻替代原理、焦虑贩卖、权威借力、时代宣言、可验证信息密度六个维度，对话术特征进行结构化评分。
+- **价值识别**　将抽象的技术叙事还原为具体的业务场景、实现机制与可验证的价值主张，识别信息缺口并生成关键追问。
 
-鉴定器会给出 0–100 的「AI 之星指数」，标出原文里的黑话、比喻和可验证的信息，再给你一句能追问下去的人话。评分只针对文本。
-
-<details>
-<summary>我信的几件事</summary>
-
-- **话术不等于能力。** 张口 Agentic Workflow，不等于懂 Agentic Workflow。
-- **缺证据，不等于说谎。** 指数衡量话术特征，不能用来判定真假。
-- **先演后拆，比只拆不演更有杀伤力。** 尤其是拆自己刚写的那段。
-
-</details>
+> 越不懂 AI 的人，越容易成为部门的 AI 之星。
 
 ---
 
