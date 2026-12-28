@@ -6,11 +6,11 @@
 
 [Co-author](https://github.com/suyoumo/3DGameAgentBench/blob/fa2d4a2c672eb49759d3245497c781bb38a46524/CITATION.cff#L264-L266)  ·  [Hugging Face Daily Papers #1](https://huggingface.co/papers/2612.41291)  ·  [arXiv](https://arxiv.org/abs/2612.41291)  ·  [试玩 Arena](https://suyoumo.github.io/3DGameAgentBench_Guess_Arena_latest_publish/#/)
 
-3DGameAgentBench 是一套面向多轮 3D 游戏开发的评测基准。它关注一个实际的选型问题——**需求反复变化时，哪个 Coding Agent 既能做好新功能，又能保住用户仍然需要的旧功能？**
+**3DGameAgentBench 将 Coding Agent 的评测从单次任务完成度拓展到真实开发场景下的持续迭代能力。**
 
 用户说「把距离提示隐藏起来」，通常不会再补一句「上一关攒的食物还得能带到下一关」。评测器会在浏览器里模拟玩家操作，把这两件事都验一遍。
 
-随着同一款游戏不断迭代，基准会根据用户新增、修改或撤回的需求，逐轮更新验收标准。开发者还可以跨版本回放测试，判断一项功能是从一开始就没做对，还是在后续改动中被破坏了。
+随着同一款 3D 游戏不断迭代，基准会根据用户新增、修改或撤回的需求，逐轮更新验收标准。开发者还可以跨版本回放测试，判断一项功能是从一开始就没做对，还是在后续改动中被破坏了。
 
 ## AI Hero · AI 之星
 
